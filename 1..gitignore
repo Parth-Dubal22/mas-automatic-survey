@@ -1,0 +1,47 @@
+cd C:\Users\Admin\Downloads\_AAmanaging
+
+# Create .gitignore
+notepad .gitignore
+```
+
+A Notepad window will open. **Copy and paste this EXACTLY:**
+```
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+*/__pycache__/
+
+# Large data files
+documents.jsonl
+mini_documents.jsonl
+id_to_embedding.npz
+
+# Model cache and downloads
+*.bin
+*.safetensors
+*.gguf
+pytorch_model.bin
+model.safetensors
+
+# Indices (can be regenerated)
+indices/
+
+# VSCode
+.vscode/
+
+# Submission CSVs (keep configs, not outputs)
+outputs/*.csv
+submission.csv
+submission_final.csv
+submission_fixed.csv
+submission_improved.csv
+
+# Compiled Python
+*.cpython-*.pyc
+*.cpython-*.pyo
