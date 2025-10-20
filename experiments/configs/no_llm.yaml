@@ -1,0 +1,29 @@
+data:
+  documents: "documents.jsonl"
+  dev_questions: "dev.json"
+  embeddings: "id_to_embedding.npz"
+index:
+  sparse_dir: "indices/sparse"
+  dense_file: "indices/dense.index"
+retrieval:
+  k_sparse: 300
+  k_dense: 300
+  k_final: 100
+  use_hybrid: true
+models:
+  llm_provider: "none"
+  llm_model: "Qwen/Qwen2-0.5B-Instruct"
+  max_tokens: 256
+  temperature: 0.7
+agents:
+  enable_query_expansion: true
+  num_expansion_queries: 3
+  enable_deduplication: true
+  enable_calibration: true
+experiments:
+  name: "no_llm"
+  probe_size: 15
+  random_seed: 42
+output:
+  submission_file: "outputs/no_llm_submission.csv"
+  verbose: false
